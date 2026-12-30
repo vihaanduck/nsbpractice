@@ -1,0 +1,19 @@
+NSB Practice Room
+Hosting and installation
+Extract the ZIP and upload its contents together to your existing HTTPS site. Keep index.html, sw.js, manifest.webmanifest and both icons in the same directory. Use the existing site address to keep browser history available. No build command is needed.
+
+Open the hosted page online once. In Chrome or Edge, use Install app when available. On iPhone or iPad use Safari → Share → Add to Home Screen. Solo practice can run offline after the files are cached. Team connections, online resources and some speech voices need a network. Downloading just index.html is enough for ordinary browser practice.
+Team practice
+Choose Team practice and create A Team and B Team separately. Save both codes privately. Use two tabs if hosting both at once. Teammates use Open dashboard with their team's code. Use the school profile to add a nickname and goal. Anyone with a code can access that board. These are shared codes without individual accounts. Avoid personal information.
+
+Keep the creator's tab open for teammates to connect. Closing the dashboard dialog keeps the connection open. After closing the tab, reopen the board with its code in the original browser on the same site. The creator's browser stores board history. Clearing storage removes local data. A team code and a game room code serve different purposes.
+
+Share your own results from Final scores → Team practice or later from the dashboard. Only submitted player rounds appear. Use a nickname. Flag question saves a local report. Training → My reports lets you download or send individual reports to the connected team. No site owner automatically receives reports.
+Training and community
+Training includes the study plan, flashcards, weekly report, focused drills, speed training, clue trainer, comeback simulation and challenge links. Subtopics and clues use keyword matching. Explanations use available question reasoning and answer comparisons. Forecasts are estimates. The practice bot is in More practice options in the lobby.
+
+Training → Community lists weekly and monthly events. Play a complete event and optionally post your best score to the connected team using a random alias. Scores are self-reported. The weekly round changes Monday at midnight UTC and monthly rounds change on the first. All players on the same build get the same event questions.
+
+Publish from Question library. Open the published playlist preview while connected to feature it on the dashboard. Team ratings use a random alias. Favorite playlists stay in your browser. The board holds up to 25 featured playlists, 300 player submissions and 100 reports.
+Results
+Buzzer replays use host receipt times and include late presses within 900 ms. A late press has no scoring effect. Network delays can affect order. The final review includes interrupt penalties, bonus conversion and your estimated buzz position. Save stats card creates a PNG without player names. Game report downloads a JSON file with questions, names, answers, attempts and timing. Review it before sharing.
