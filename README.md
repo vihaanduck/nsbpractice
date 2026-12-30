@@ -18,3 +18,9 @@ of either platform.
 
 Please obtain permission before redistributing original
 project materials.
+
+## Signal
+Signal is one of the two practice sites, originally created by Bowen D. It can be accessed at [signal-science-bowl.onrender.com](signal-science-bowl.onrender.com).
+
+## NSB Practice
+NSB Practice (sometimes abbreviated NSBP) is the second of the practice sites, originally created by Vihaan P. It can be accessed at [nsbpractice.netlify.app](nsbpractice.netlify.app)
