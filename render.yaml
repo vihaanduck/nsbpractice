@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: signal-science-bowl
+    name: nsb-signal-joint
     runtime: docker
     plan: free
     healthCheckPath: /

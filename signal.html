@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d1221" />
+  <title>Signal — Science Bowl Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=merged1" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Signal home"><span class="brand-mark">S</span><span>signal<span class="brand-dot">.</span></span></a>
+      <div class="sidebar-label">PRACTICE</div>
+      <button class="nav-item active" id="navHome"><span class="nav-icon">⌂</span> Practice room</button>
+      <button class="nav-item" id="navLibrary"><span class="nav-icon">▤</span> Question library <span class="nav-count" id="questionCount">08</span></button>
+      <div class="sidebar-bottom"><div class="side-status"><i></i><span>Ready to play</span></div><div class="sidebar-foot">A LITTLE FASTER<br>EVERY ROUND.</div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="crumb">SCIENCE BOWL <span>/</span> PRACTICE</div><div class="top-actions"><a class="outline-btn about-btn" href="https://sites.google.com/view/signalnsb/about" target="_blank" rel="noopener noreferrer">About</a></div></header>
+      <section id="homeView" class="view">
+        <a class="outline-btn" href="./index.html">← NSB Practice &amp; Training</a><div class="hero-row"><div><div class="eyebrow"><span class="eyebrow-line"></span> TRAIN LIKE IT’S GAME DAY</div><h1>Quick minds.<br><em>Quicker buzzers.</em></h1><p class="hero-copy">Get your team together and sharpen your instincts with released Science Bowl questions.</p></div><div class="orbit-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">✳</div><span class="orbit-tag tag-a">BIO</span><span class="orbit-tag tag-b">PHY</span><span class="orbit-tag tag-c">MATH</span><span class="orbit-tag tag-d">CHEM</span></div></div>
+        <div class="action-grid"><article class="action-card create-card"><div class="card-icon purple">＋</div><div class="card-kicker">HOST A SESSION</div><h2>Start a room</h2><p>Set the pace, pick a set, and invite your team with a room code.</p><button class="primary-btn" id="createRoom">Create practice room <span>↗</span></button></article><article class="action-card join-card"><div class="card-icon mint">↗</div><div class="card-kicker">JOIN YOUR TEAM</div><h2>Enter a room</h2><p>Have a code? Drop in and get ready to buzz.</p><form id="joinForm" class="join-form"><input id="joinCode" maxlength="5" placeholder="ROOM CODE" aria-label="Room code" autocomplete="off"><button class="dark-btn" type="submit">Join room <span>→</span></button></form><div class="form-error" id="joinError"></div></article></div>
+        <div class="home-bottom"><div class="feature-note"><span class="spark">✦</span><div><b>BUZZ IN. LOCK IT IN.</b><p>First buzz takes the floor. Your reflexes do the rest.</p></div></div><a class="source-link" href="https://science.osti.gov/wdts/nsb/Regional-Competitions/Resources/HS-Sample-Questions" target="_blank" rel="noreferrer">Official DOE sample packets <span>↗</span></a></div>
+      </section>
+      <section id="roomView" class="view hidden"></section>
+      <div id="speedControl" class="speed-control hidden"><span>READING SPEED</span><button class="outline-btn" id="speedDown" aria-label="Read slower">−</button><output id="speedValue">150 WPM</output><button class="outline-btn" id="speedUp" aria-label="Read faster">+</button></div>
+      <section id="libraryView" class="view hidden"><div class="library-head"><div class="eyebrow"><span class="eyebrow-line"></span> THE QUESTION BANK</div><h1>Pick your <em>discipline.</em></h1><p class="hero-copy">Practice across the core Science Bowl categories.</p></div><div class="subject-grid" id="subjectGrid"></div><div class="library-source">Starter questions are from the <a href="https://science.osti.gov/wdts/nsb/Regional-Competitions/Resources/HS-Sample-Questions" target="_blank" rel="noreferrer">DOE High School released sample question packets</a>. DOE notes that answers to some questions can change as science advances.</div></section>
+    </main>
+  </div>
+  <div id="modalRoot"></div>
+  <div class="toast" id="toast"></div>
+  <script src="question-bank.js?v=merged1"></script>
+  <script src="bonus-bank.js?v=merged1"></script>
+  <script src="math-reader.js?v=20261229-7"></script>
+  <script src="app.js?v=merged1"></script>
+</body>
+</html>
