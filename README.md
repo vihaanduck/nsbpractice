@@ -1,11 +1,20 @@
-# Signal — Science Bowl Practice
+# NSB Collaboration
 
-A small Science Bowl practice site with joinable LAN rooms, team lobbies, a first-buzz lockout, moderator-paced word-by-word question reading, answer reveal, and scoring. Repeats of questions are removed. DOE notes that some answers may change over time.
+A collaborative project between two independent National
+Science Bowl practice platforms.
 
-## Answering and scoring
+## Goals
+- Improve question accuracy
+- Develop shared answer explanations
+- Create weekly community challenges
+- Enable cross-platform compatibility
+- Improve math notation and pronunciation
+- Develop shared practice resources
 
-The player who wins the buzz selects a multiple-choice option or types a short answer. The room checks it automatically: correct answers add 4 points; an incorrect answer locks that team out for the toss-up so the other team can try. The moderator can accept or reject the submitted answer with the override button. The room creator or assigned moderator can also play from their team while moderating.
+## Ownership
+Both platforms remain independently owned and operated.
+Contributing to this repository does not grant ownership
+of either platform.
 
-## Answer visibility
-
-Each submitted answer is shown to the whole room. **Reveal answer** displays the key only in the moderator’s browser; **Reveal all** publishes it to the room and unlocks the next question.
+Please obtain permission before redistributing original
+project materials.
